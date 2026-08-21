@@ -13,6 +13,7 @@ When to use each design sub-skill.
 | cip-design | Corporate Identity Program (50 deliverables) | SKILL.md + 3 references + 3 scripts |
 | slides | HTML presentations with Chart.js | SKILL.md + 4 references |
 | banner-design | Banners for social, ads, web, print (22 styles) | SKILL.md + 1 reference |
+| writing | Posts, threads, captions, newsletters, launch copy | SKILL.md + 3 references + search |
 | icon-design | SVG icon generation (15 styles, Gemini 3.1 Pro) | SKILL.md + 1 reference + 1 script |
 
 ## Routing by Task Type
@@ -79,6 +80,15 @@ When to use each design sub-skill.
 - Print banners and covers
 - 22 art direction styles (minimalist, bold typography, gradient, glassmorphism, etc.)
 
+### Writing / Post Tasks
+**→ writing**
+
+- Social posts, threads, and captions (X, LinkedIn, Instagram, Threads, TikTok)
+- Launch notes, changelogs, waitlist copy
+- Newsletters, blog openings, email subject lines
+- Rewrites: shorter, clearer, more on-brand, platform-native
+- Always start with `writing/scripts/search.py "<query>" --brief`
+
 ### Icon Design Tasks
 **→ icon-design**
 
@@ -109,6 +119,10 @@ When to use each design sub-skill.
 | "Generate a settings icon" | icon-design |
 | "Create SVG icons for my app" | icon-design |
 | "Design an icon set" | icon-design |
+| "Write a LinkedIn post" | writing |
+| "Draft an X thread" | writing |
+| "Instagram caption for this launch" | writing |
+| "Newsletter subject lines" | writing |
 
 ## Multi-Skill Workflows
 
@@ -181,8 +195,8 @@ npx shadcn@latest add button card input
 
 ## When to Use Multiple Skills
 
-Use **all eight** when:
-- Complete brand package from scratch (logo → CIP → presentation)
+Use **all nine** when:
+- Complete brand package from scratch (logo → CIP → presentation → launch copy)
 
 Use **brand + design-system + ui-styling** when:
 - Design system setup and implementation
@@ -195,6 +209,12 @@ Use **logo-design + cip-design + slides** when:
 
 Use **banner-design + brand** when:
 - Social media presence: branded banners across all platforms
+
+Use **writing + brand** when:
+- On-brand posts, threads, captions, or launch copy
+
+Use **writing + banner-design** (or social photos) when:
+- The post needs both copy and a visual
 
 Use **icon-design + design-system** when:
 - Custom icon set matching design tokens and component specs

@@ -1,0 +1,35 @@
+format_name,keywords,structure,length,best_platforms,when_to_use,template,notes
+Single post,"single, one post, standalone, 단문, 한장",Hook line → 1-4 supporting lines → optional CTA,1 unit within platform limit,"X LinkedIn Threads Instagram",One idea one link one ask,"{Hook}. {Support}. {Optional CTA}.",If you need a second idea it is a thread or a carousel
+Thread,"thread, tweetstorm, 스레드, 연재",1 hook tweet + 4-11 body tweets + closer,5-12 posts,"X Threads LinkedIn document-style",A sequence or argument that cannot fit one post,"1) {Hook that promises the list or story}. 2-N) {One beat each}. Last) {Takeaway + CTA}.",Number posts. Each post must make sense if unbundled. No "1/47"
+Carousel caption,"carousel, slides caption, 캐러셀",Cover hook in caption + save CTA; slides carry the list,Caption 1-3 sentences; 6-10 slides,"Instagram LinkedIn",Educational lists frameworks checklists,"Caption: {Hook + what slide 1 promises}. Slides: {Cover} {N points} {Closer recap}.",First slide is a poster. Last slide is a recap plus follow/save
+Hook + body,"hook body, classic social, 훅본문",One-line hook then paragraph body,Hook ≤ 12 words; body 40-150 words,"LinkedIn Facebook Instagram",Most organic posts,"{Hook line}
+
+{Body that pays it off}
+{CTA}",The hook must not be a title sitting above a blog
+Launch note,"launch, shipped, release, 출시, 런칭",What shipped → who it is for → how to try,80-180 words or a short thread,"X LinkedIn Newsletter Changelog",Version releases feature drops,"{Product} now {does X}. Built for {who}. Try it: {path}. {One proof}.",Do not bury the feature name. Lead with the user-visible change
+Changelog blurb,"changelog, release notes, 변경사항, 릴리즈",User-visible change first then why,1-3 bullets per item,"Email X Docs",Weekly notes patches,"- {Verb} {object}: {why you care}",Write for humans not git commits. No refactored internals unless they change UX
+Waitlist teaser,"waitlist, coming soon, tease, 웨이트리스트",Promise → proof of taste → email capture,40-90 words,"Landing X Email Instagram",Prelaunch,"{Outcome they want} without {pain}. Join the list — we open {when}.",Show a real artifact (screenshot number) not vapor
+How-to post,"howto, steps, tutorial, 하우투, 따라하기",Outcome → numbered steps → pitfall,5-9 short steps,"Blog LinkedIn Instagram YouTube",Teaching a task,"How to {result}
+1. {Step}
+2. {Step}
+…
+Avoid: {common fail}",Each step starts with a verb. One pitfall is more useful than five tips
+Story post,"story, anecdote, 이야기, 에피소드",Scene → complication → change → lesson,120-250 words,"LinkedIn Newsletter Instagram",Trust and memory,"{In-the-moment opening}. {What went wrong}. {What we did}. {What I would repeat}.",Lesson last. If the lesson could be anyone's delete the story
+Thought leadership,"thought leadership, opinion, 인사이트, 칼럼",Claim → evidence → implication for the reader,150-300 words,"LinkedIn Blog X",Category and point of view,"{Claim}. {Evidence}. {What you should do differently on Monday}.",Opinions without receipts are hot takes not leadership
+AMA / Q&A,"ama, qanda, faq, 질문답변",Pin the topic → answer in their words,Answer 50-120 words each,"Reddit LinkedIn X",Trust and support,"Q: {user wording}
+A: {direct answer then one extra detail}",Answer the question first. Extra context second
+Hiring post,"hiring, job, we are hiring, 채용, 구인",Role → problem they will own → how to apply,80-160 words,"LinkedIn X",Open roles,"We are hiring a {role} to {mission-sized problem}. You will {3 outcomes}. Apply: {link}.",Lead with the problem not the perk list. Salary range if you can
+Incident note,"incident, outage, apology, 장애, 사과",What happened → who was hit → status → next update,80-150 words,"X Email Status",Downtime security bugs,"At {time tz} {what broke}. Impact: {who}. Status: {now}. Next update: {when}.",No we take this seriously as sentence one. Facts first
+Newsletter issue,"newsletter issue, digest, 뉴스레터호",Subject → one story → one link → signoff,400-800 words or a 150-word brief,"Email Substack",Recurring send,"Subject: {specific}
+{Payoff first line}
+{Story or find}
+{Single CTA}",One topic. Preview text continues the subject
+Product update email,"product email, we shipped, 업데이트메일",Subject = the feature. Body = what + why + button,80-160 words,"Email",User-facing releases,"Subject: {Feature} is live
+{First line = what they can do}
+{2 sentences why}
+{Button}",Do not recap the whole company. One feature one button
+Quote / pull-quote,"quote, pull quote, 인용",Attribution + line that stands alone,1-2 sentences,"Instagram X LinkedIn",Brand voice and recycling long-form,"{Quote}
+— {Who} {context}",The quote must work without the article. Add a one-line why it matters if needed
+Poll / question,"poll, question post, 투표, 질문글",One charged question + 2-4 options or a yes-frame,1-3 sentences,"X LinkedIn Instagram",Research and comments,"{Context in 1 line}
+{Question that is not yes/no unless you mean it}",Never ask agree? on a sales pitch. Options must be mutually exclusive
+Bio / blurb,"bio, about, profile, 소개, 프로필",Who + for whom + proof + link,X 160; IG 150; LinkedIn headline 220,"X Instagram LinkedIn",Profiles,"{Role} helping {audience} {outcome}. {One proof}. {Link}.",No world-class passionate leftover. Update the proof every quarter
