@@ -327,3 +327,4 @@ This sub-skill handles social media image design only. Does NOT handle:
 - Print production files (CMYK, bleed)
 - Direct social media posting/scheduling
 - AI image generation (use `ai-artist` skill for that)
+- Post/caption copy (use the `writing` skill)

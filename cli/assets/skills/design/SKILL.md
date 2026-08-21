@@ -1,6 +1,6 @@
 ---
 name: design
-description: "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads."
+description: "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform), post and caption writing (12 platforms, 20 formulas). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, write post, draft caption, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads."
 argument-hint: "[design-type] [context]"
 license: MIT
 metadata:
@@ -22,6 +22,7 @@ Unified design skill: brand, tokens, UI, logo, CIP, slides, banners, social phot
 - Presentations and pitch decks
 - Banner design for social media, ads, web, print
 - Social photos for Instagram, Facebook, LinkedIn, Twitter, Pinterest, TikTok
+- Posts, threads, captions, newsletters, and launch copy
 
 ## Sub-skill Routing
 
@@ -35,6 +36,7 @@ Unified design skill: brand, tokens, UI, logo, CIP, slides, banners, social phot
 | Presentations, pitch decks | Slides (built-in) | `references/slides.md` |
 | Banners, covers, headers | Banner (built-in) | `references/banner-sizes-and-styles.md` |
 | Social media images/photos | Social Photos (built-in) | `references/social-photos-design.md` |
+| Posts, threads, captions, newsletters | Writing (external skill) | `writing` skill |
 | SVG icons, icon sets | Icon (built-in) | `references/icon-design.md` |
 
 ## Logo Design (Built-in)
@@ -240,6 +242,19 @@ Load `references/social-photos-design.md` for sizes, templates, best practices.
 | IG Carousel | 1080×1350 | LinkedIn | 1200×627 |
 | YT Thumb | 1280×720 | Pinterest | 1000×1500 |
 
+## Writing (External)
+
+Posts, threads, captions, newsletters, launch notes. Searchable platforms / formulas / tones / formats.
+
+Load the `writing` skill. Always start with a brief:
+
+```bash
+python3 .claude/skills/writing/scripts/search.py "linkedin saas launch professional" --brief
+python3 .claude/skills/writing/scripts/search.py "x thread product hunt" --brief --platform x --tone witty
+```
+
+Draft 2–3 labeled options. Pair with Social Photos or `banner-design` when a visual is needed.
+
 ## Workflows
 
 ### Complete Brand Package
@@ -274,6 +289,7 @@ Load `references/social-photos-design.md` for sizes, templates, best practices.
 | Slides Strategy | `references/slides-strategies.md` |
 | Banner Sizes & Styles | `references/banner-sizes-and-styles.md` |
 | Social Photos Guide | `references/social-photos-design.md` |
+| Writing (posts & copy) | `../writing/SKILL.md` |
 | Icon Design Guide | `references/icon-design.md` |
 
 ## Scripts
@@ -309,5 +325,5 @@ pip install google-genai pillow
 
 ## Integration
 
-**External sub-skills:** brand, design-system, ui-styling
+**External sub-skills:** brand, design-system, ui-styling, writing
 **Related Skills:** frontend-design, ui-ux-pro-max, ai-multimodal, chrome-devtools
